@@ -1,0 +1,51 @@
+booth_id,ward,constituency,total_voters,votes_party_a,votes_party_b,votes_party_c,votes_nota,prev_votes_party_a,prev_votes_party_b,prev_votes_party_c,latitude,longitude,feedback_text
+BOOTH_001,Rajpur,Metro Assembly,1850,620,510,180,35,550,580,170,28.6234,77.2089,Government has done good work in road construction this year.
+BOOTH_002,Rajpur,Metro Assembly,1420,480,390,140,25,420,450,130,28.6198,77.2134,New school building is appreciated by all parents.
+BOOTH_003,Mahanagar,Metro Assembly,2100,750,680,220,40,680,710,210,28.6312,77.1987,No water supply for the past 3 months very disappointed.
+BOOTH_004,Mahanagar,Metro Assembly,1680,520,530,170,30,580,490,160,28.6278,77.1942,Drainage system still not fixed despite repeated complaints.
+BOOTH_005,Civil Lines,Metro Assembly,1950,710,550,200,38,600,620,190,28.6456,77.2156,Excellent healthcare facilities opened recently.
+BOOTH_006,Civil Lines,Metro Assembly,1320,410,380,120,22,450,360,115,28.6423,77.2201,Things are okay nothing special to report.
+BOOTH_007,Aminabad,Metro Assembly,2300,820,740,250,45,750,780,240,28.6089,77.2345,Corruption is rampant nobody listens to our complaints.
+BOOTH_008,Aminabad,Metro Assembly,1780,580,560,185,32,620,520,175,28.6056,77.2312,Power cuts every day we are suffering badly.
+BOOTH_009,Chowk,Metro Assembly,1550,490,420,150,28,520,400,145,28.5934,77.2478,New park and community center is great for families.
+BOOTH_010,Chowk,Metro Assembly,1900,650,590,200,35,580,640,190,28.5901,77.2445,Good employment opportunities created by factories nearby.
+BOOTH_011,Husainabad,Metro Assembly,2050,720,680,210,38,680,700,200,28.5823,77.2567,Crime rate has increased women feel unsafe at night.
+BOOTH_012,Husainabad,Metro Assembly,1450,440,410,130,24,480,390,125,28.5789,77.2534,Local MLA has been very responsive to our issues.
+BOOTH_013,Aliganj,Metro Assembly,1670,560,470,160,30,510,500,155,28.6567,77.1823,Public transport improved significantly with new bus route.
+BOOTH_014,Aliganj,Metro Assembly,2200,790,710,240,42,720,750,230,28.6534,77.1789,Promises were made but nothing delivered in 5 years.
+BOOTH_015,Gomtinagar,Metro Assembly,1820,630,520,180,34,570,560,175,28.6123,77.1678,Smart city project has transformed our ward positively.
+BOOTH_016,Gomtinagar,Metro Assembly,1580,500,460,155,28,540,430,150,28.6089,77.1645,Garbage collection is irregular area is always dirty.
+BOOTH_017,Indira Nagar,Metro Assembly,1920,680,570,190,36,620,600,185,28.6389,77.1534,Government has done good work in road construction this year.
+BOOTH_018,Indira Nagar,Metro Assembly,1380,420,390,125,22,460,370,120,28.6356,77.1501,Mixed feelings about the administration this term.
+BOOTH_019,Vikas Nagar,Metro Assembly,2150,770,700,230,42,700,740,220,28.6234,77.1389,New school building is appreciated by all parents.
+BOOTH_020,Vikas Nagar,Metro Assembly,1720,560,510,175,32,600,480,170,28.6201,77.1356,No water supply for the past 3 months very disappointed.
+BOOTH_021,Rajpur,Suburban Assembly,1600,510,440,160,28,480,470,155,28.5678,77.2089,Excellent healthcare facilities opened recently.
+BOOTH_022,Rajpur,Suburban Assembly,1900,660,580,200,36,600,620,195,28.5645,77.2056,Power cuts every day we are suffering badly.
+BOOTH_023,Mahanagar,Suburban Assembly,1480,460,420,140,26,500,390,135,28.5789,77.1978,Good employment opportunities created by factories nearby.
+BOOTH_024,Mahanagar,Suburban Assembly,2000,710,640,215,38,650,680,210,28.5756,77.1945,Crime rate has increased women feel unsafe at night.
+BOOTH_025,Civil Lines,Suburban Assembly,1750,600,520,180,34,550,560,175,28.5890,77.2178,Local MLA has been very responsive to our issues.
+BOOTH_026,Civil Lines,Suburban Assembly,1350,410,370,120,22,440,350,115,28.5857,77.2145,Corruption is rampant nobody listens to our complaints.
+BOOTH_027,Aminabad,Suburban Assembly,2100,750,690,225,40,690,730,220,28.5523,77.2367,Public transport improved significantly with new bus route.
+BOOTH_028,Aminabad,Suburban Assembly,1620,520,480,165,30,560,450,160,28.5490,77.2334,Garbage collection is irregular area is always dirty.
+BOOTH_029,Chowk,Suburban Assembly,1850,640,560,190,35,580,600,185,28.5412,77.2489,Smart city project has transformed our ward positively.
+BOOTH_030,Chowk,Suburban Assembly,1520,470,430,145,27,510,410,140,28.5379,77.2456,Promises were made but nothing delivered in 5 years.
+BOOTH_031,Husainabad,Suburban Assembly,1950,690,610,200,37,630,650,195,28.5301,77.2578,Government has done good work in road construction this year.
+BOOTH_032,Husainabad,Suburban Assembly,1400,430,390,125,23,470,370,120,28.5268,77.2545,No water supply for the past 3 months very disappointed.
+BOOTH_033,Aliganj,Suburban Assembly,1780,610,530,175,33,560,570,170,28.6090,77.1834,New school building is appreciated by all parents.
+BOOTH_034,Aliganj,Suburban Assembly,2050,730,660,220,40,670,700,215,28.6057,77.1801,Drainage system still not fixed despite repeated complaints.
+BOOTH_035,Gomtinagar,Suburban Assembly,1680,550,480,165,30,510,520,160,28.5645,77.1689,Excellent healthcare facilities opened recently.
+BOOTH_036,Gomtinagar,Suburban Assembly,1920,670,590,195,36,610,630,190,28.5612,77.1656,Things are okay nothing special to report.
+BOOTH_037,Indira Nagar,Suburban Assembly,1550,490,430,150,28,530,410,145,28.5867,77.1545,New park and community center is great for families.
+BOOTH_038,Indira Nagar,Suburban Assembly,2200,790,720,240,42,730,760,235,28.5834,77.1512,Power cuts every day we are suffering badly.
+BOOTH_039,Vikas Nagar,Suburban Assembly,1450,440,400,130,24,480,380,125,28.5712,77.1401,Good employment opportunities created by factories nearby.
+BOOTH_040,Vikas Nagar,Suburban Assembly,1800,620,550,180,34,570,590,175,28.5679,77.1368,Crime rate has increased women feel unsafe at night.
+BOOTH_041,Rajpur,Metro Assembly,1650,540,470,165,30,500,510,160,28.6290,77.2112,Local MLA has been very responsive to our issues.
+BOOTH_042,Mahanagar,Metro Assembly,1920,680,600,195,36,620,640,190,28.6345,77.2009,Mixed feelings about the administration this term.
+BOOTH_043,Civil Lines,Metro Assembly,1480,460,410,140,26,490,390,135,28.6478,77.2178,Promises were made but nothing delivered in 5 years.
+BOOTH_044,Aminabad,Metro Assembly,2050,730,660,220,40,670,700,215,28.6112,77.2378,Smart city project has transformed our ward positively.
+BOOTH_045,Chowk,Metro Assembly,1760,590,510,175,32,540,550,170,28.5956,77.2501,Garbage collection is irregular area is always dirty.
+BOOTH_046,Husainabad,Metro Assembly,1380,420,380,125,22,460,360,120,28.5845,77.2589,Government has done good work in road construction this year.
+BOOTH_047,Aliganj,Metro Assembly,1900,660,580,200,36,600,620,195,28.6601,77.1856,No water supply for the past 3 months very disappointed.
+BOOTH_048,Gomtinagar,Metro Assembly,1550,490,430,150,28,530,410,145,28.6156,77.1701,Excellent healthcare facilities opened recently.
+BOOTH_049,Indira Nagar,Metro Assembly,2100,750,680,220,40,690,720,215,28.6412,77.1567,New park and community center is great for families.
+BOOTH_050,Vikas Nagar,Metro Assembly,1700,570,500,170,32,530,540,165,28.6267,77.1412,Public transport improved significantly with new bus route.

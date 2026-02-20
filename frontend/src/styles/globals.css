@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-color: #2563eb;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800;
+}
+
+/* Custom scrollbar — light theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+
+/* Glass card */
+.glass-card {
+  @apply bg-white/90 backdrop-blur-sm border border-slate-200 rounded-xl shadow-sm;
+}
+
+/* Metric card hover */
+.metric-card {
+  @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+}
+
+/* Risk badge colors — light variants */
+.risk-high { @apply bg-red-50 text-red-700 border-red-200; }
+.risk-medium { @apply bg-yellow-50 text-yellow-700 border-yellow-200; }
+.risk-low { @apply bg-green-50 text-green-700 border-green-200; }
+
+/* Pulse animation for live indicator */
+.live-indicator {
+  @apply inline-block w-2.5 h-2.5 bg-emerald-500 rounded-full;
+  animation: livePulse 2s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.2); }
+}

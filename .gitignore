@@ -1,0 +1,32 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment variables
+.env
+backend/.env
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test outputs
+test_report.pdf
+test_report.pptx
+
+# Byte-compiled
+*.py[cod]
